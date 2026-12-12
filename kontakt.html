@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kontakt forma sajta o Vizantijskom carstvu.">
+    <title>Vizantijsko carstvo | Kontakt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+    <h1 class="site-title"><a href="index.html">Vizantijsko carstvo</a></h1>
+    <input class="menu-toggle" type="checkbox" id="menu-toggle">
+		<label class="menu-label" for="menu-toggle">Meni</label>
+    <nav class="main-nav" aria-label="Glavna navigacija">
+        <a href="index.html">Početna</a><a href="istorija.html">Istorija</a><a href="carevi.html">Carevi</a><a href="kontakt.html" aria-current="page">Kontakt</a>
+    </nav>
+</div></header>
+<main>
+    <section class="hero"><h2>Kontakt</h2><p>Imate pitanje, predlog ili komentar u vezi sa sajtom? Popunite kontakt formu.</p></section>
+    <div class="contact-layout">
+        <section class="contact-card">
+            <h2>Pošaljite poruku</h2>
+            <p>Polja označena zvezdicom su obavezna.</p>
+            <form action="#" method="get">
+                <div class="form-group"><label for="ime">Ime i prezime *</label><input type="text" id="ime" name="ime" placeholder="Vaše ime i prezime" required minlength="3"></div>
+                <div class="form-group"><label for="email">E-mail adresa *</label><input type="email" id="email" name="email" placeholder="primer@email.com" required></div>
+                <div class="form-group"><label for="tema">Tema poruke</label><select id="tema" name="tema"><option value="pitanje">Pitanje</option><option value="predlog">Predlog</option><option value="komentar">Komentar</option></select></div>
+                <div class="form-group"><label for="poruka">Poruka *</label><textarea id="poruka" name="poruka" placeholder="Unesite tekst poruke..." required minlength="10"></textarea></div>
+				<button class="submit-button" type="submit">Pošalji poruku</button>
+            </form>
+        </section>
+        <aside class="contact-card">
+            <h2>O projektu</h2>
+            <p>Ovaj sajt je izrađen kao projekat iz predmeta Osnove veb tehnologija.</p>
+            <p><strong>Tema:</strong> Vizantijsko carstvo</p>
+            <p><strong>Autor:</strong> Matej Muha</p>
+			<p><strong>Fakultet:</strong> VTŠ Novi Sad</p>
+            <p><strong>Broj indeksa:</strong> IT103/24</p>
+        </aside>
+    </div>
+</main>
+<footer class="site-footer"><div class="site-footer-inner"><p>Kontakt — Vizantijsko carstvo</p></div></footer>
+</body>
+</html>
